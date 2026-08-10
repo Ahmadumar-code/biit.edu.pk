@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Programs</title>
+    <!-- Include Bootstrap CSS and JS, and your custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8sh+or4lc2e5c5xmK9HqcF5f5Oj04meM1a7xj"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets1/css/templatemo-villa-agency.css">
+    <link rel="stylesheet" href="assets1/css/academic_program.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/magnific.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/owl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/inpage-style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .list-group-item.active{
+            color: #fff !important;
+             border-color: transparent !important;
+        }
+
+
+        .content h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            text-align: center;
+        }
+
+        .main-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9em;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-table thead tr {
+            background-color: #009879;
+            color: #ffffff;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .main-table th,
+        .main-table td {
+            padding: 12px 15px;
+            border: 2px solid #0c7347;
+            /*border: 1px solid #ddd;*/
+        }
+
+        .main-table tbody tr {
+            border-bottom: 1px solid #ddd;
+        }
+
+        .main-table tbody tr:nth-of-type(even) {
+            background-color: #f3f3f3;
+        }
+
+        .main-table tbody tr:last-of-type {
+            border-bottom: 2px solid #009879;
+        }
+
+        .main-table tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .content {
+
+            text-align: justify;
+            font-weight: 500;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            margin-top: 1em;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .content {
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            text-align: center;
+            color: #333;
+        }
+
+        h4 {
+            margin-top: 20px;
+            color: #555;
+        }
+
+        p,
+        ul {
+            text-align: justify;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .example-project {
+            font-style: italic;
+            color: #666;
+        }
+
+        .white-icon {
+            color: white;
+        }
+
+
+        .enhanced-logo img {
+            width: 150px;
+            height: auto;
+        }
+
+        .apply-now-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            font-size: 16px;
+            white-space: nowrap;
+            min-width: 120px;
+            height: 40px;
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .apply-now-btn {
+                font-size: 14px;
+                padding: 8px 16px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-area {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .custom-container-footer {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .widget_about .details {
+                text-align: center !important;
+            }
+
+            .widget_nav_menu {
+                text-align: center !important;
+            }
+
+            .widget_contact {
+                text-align: center !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Hide the menu initially */
+            .navbar-collapse {
+                display: none;
+            }
+
+            /* Show the menu when the show class is added */
+            .navbar-collapse.show {
+                display: block;
+            }
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* Ensure it's above other content */
+        }
+
+        .preloader .loader {
+            border: 6px solid #f3f3f3;
+            /* Light grey */
+            border-top: 6px solid #009879;
+            /* Blue */
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="tab-pane fade show active" role="tabpanel">
+        <div class="row d-flex">
+            <div class="col-lg-8 mt-2 d-flex flex-column ai-main-img">
+                <!--<h3>Software Engineering</h3>-->
+                <img src="assets1/images/ADPmob.webp" alt="">
+
+            </div>
+            <div class="col-lg-4 mt-4 d-flex flex-column">
+                <div class="info-table ai-side-bar">
+                    <ul class="ai-sidebar-list">
+                        <li class="list-group-item" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" type="button" data-target="fee">Fee Structure</li>
+                        <li class="list-group-item" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" type="button" data-target="2-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" type="button" data-target="fyp-research">FYP & Research</li>
+                        <!-- <li class="list-group-item" type="button" data-target="degree-desc">Introduction</li>
+                        <li class="list-group-item" type="button" data-target="procedure">How to get in</li>
+                        <li class="list-group-item" type="button" data-target="credit-hours">Degree Requirements</li>
+                        <li class="list-group-item" type="button" data-target="PLOs">Learning Outcomes</li>
+                        <li class="list-group-item" type="button" data-target="2-year-timetable">2 Year Plan</li>
+                        <li class="list-group-item" type="button" data-target="advisors-career">Advisors & Career</li>
+                        <li class="list-group-item" type="button" data-target="facilities">Facilities</li>
+                        <li class="list-group-item" type="button" data-target="fyp-research">FYP & Research</li> -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-12 mt-3 ai-bottom">
+
+            <div id="degree-desc" class="content">
+                <div class="ai-content-top"></div>
+                <h1 class="title ai-content-head">ADP CS (Mobile App Development) Degree Description</h1>
+                <p class="ai-content-para">In today’s digital era, Pakistan’s rapid adoption of smartphones and mobile
+                    technologies has created a surge in demand for skilled mobile app developers. The Associate Degree
+                    in Computer Science with a specialization in Mobile App Development is a two-year career-focused
+                    program designed to equip students with the technical expertise and hands-on experience needed to
+                    thrive in the fast-growing app economy.
+                    <br><br>
+                    As the world of information technology evolves, there is a greater need than ever for computer
+                    scientists who understand the fundamental concepts of computing. Our education starts with a solid
+                    foundation in key computer science principles, including programming, data structures, algorithms,
+                    and computer architecture. Students will learn competency in a variety of programming languages as
+                    well as problem-solving skills necessary for dealing with complicated real-world situations.
+                    <br><br>
+                    This program provides a strong foundation in core computer science principles, including
+                    programming, algorithms, and software development, while specializing in cutting-edge mobile
+                    technologies. Students will gain proficiency in Android and iOS app development, cross-platform
+                    frameworks (Flutter, React Native), UI/UX design, and backend integration. Through project-based
+                    learning, they will build real-world applications, mastering industry-standard tools like Kotlin,
+                    Swift, Firebase, and APIs.
+                </p>
+                <br />
+                <!-- <div class="container1 hidden content-1" id="faqs-content">
+  <div id="faqs" class="content"> -->
+    <div class="nu-accordion" id="nuAccordion" data-single-open="true">
+
+      <!-- Item 1 -->
+      <div class="nu-acc-item" aria-expanded="false">
+        <button class="nu-acc-button" type="button" aria-expanded="false" aria-controls="nu-panel-1" id="nu-trigger-1">
+          <span class="nu-acc-icon">+</span>
+          <span class="nu-acc-title">What are the eligibility criteria for scholarships offered by the institution?</span>
+        </button>
+        <div class="nu-acc-panel" id="nu-panel-1" role="region" aria-labelledby="nu-trigger-1">
+          <div class="nu-acc-panel-inner">
+            <p>We provide scholarship as per the given criteria:</p>
+            <p>
+              <li>Merit scholarship is awarded to students who get 80% Marks or above.</li>
+              <li>Need based scholarship is awarded to some students after the process.</li>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="nu-acc-item" aria-expanded="false">
+        <button class="nu-acc-button" type="button" aria-expanded="false" aria-controls="nu-panel-2" id="nu-trigger-2">
+          <span class="nu-acc-icon">+</span>
+          <span class="nu-acc-title">Is it possible to submit the semester fee through installment payments?</span>
+        </button>
+        <div class="nu-acc-panel" id="nu-panel-2" role="region" aria-labelledby="nu-trigger-2">
+          <div class="nu-acc-panel-inner">
+            <p>Yes, students can submit their fee through installment payments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="nu-acc-item" aria-expanded="false">
+        <button class="nu-acc-button" type="button" aria-expanded="false" aria-controls="nu-panel-3" id="nu-trigger-3">
+          <span class="nu-acc-icon">+</span>
+          <span class="nu-acc-title">Is the institute affiliated with Arid Agriculture University?</span>
+        </button>
+        <div class="nu-acc-panel" id="nu-panel-3" role="region" aria-labelledby="nu-trigger-3">
+          <div class="nu-acc-panel-inner">
+            <p> Yes, our institute is affiliated with Arid Agriculture University, and the degree offered is accredited by Arid Agriculture University Rawalpindi.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="nu-acc-item" aria-expanded="false">
+        <button class="nu-acc-button" type="button" aria-expanded="false" aria-controls="nu-panel-4" id="nu-trigger-4">
+          <span class="nu-acc-icon">+</span>
+          <span class="nu-acc-title">How can students access the class timetable or schedule for the semester?</span>
+        </button>
+        <div class="nu-acc-panel" id="nu-panel-4" role="region" aria-labelledby="nu-trigger-4">
+          <div class="nu-acc-panel-inner">
+            <p> Students can access the class timetable or schedule for the semester through several channels.
+              Firstly, the administration sends the timetable to students' respective official Whatsapp groups established by the university. Additionally, the schedule is prominently displayed on notice boards across campus.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="nu-acc-item" aria-expanded="false">
+        <button class="nu-acc-button" type="button" aria-expanded="false" aria-controls="nu-panel-5" id="nu-trigger-5">
+          <span class="nu-acc-icon">+</span>
+          <span class="nu-acc-title">How many degree programs are offered by your institute?</span>
+        </button>
+        <div class="nu-acc-panel" id="nu-panel-5" role="region" aria-labelledby="nu-trigger-5">
+          <div class="nu-acc-panel-inner">
+            Degree Programs offered:
+                  <p>
+                    <li>ADP (Artificial Intelligence)</li>
+                    <li>ADP CS (Mobile App Development)</li>
+                    <li>ADP CS (Web Development)</li>
+                    <li>BBA (Finance)</li>
+                    <li>BBA (HR)</li>
+                    <li>BBA (Marketing)</li>
+                    <li>BET (Information)</li>
+                    <li>BS Accounting & Finance</li>
+                    <li>BS Biochemistry</li>
+                    <li>BS Biotechnology</li>
+                    <li>BS Microtechnology</li>
+                    <li>BS MLT</li>
+                    <li>BSCS (Artificial Intelligence)</li>
+                    <li>BSCS (General Computing)</li>
+                    <li>BSCS (Software Engineering)</li>
+                  </p>
+
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  <!-- </div>
+</div> -->
+
+            </div>
+            
+            <div class="container my-5">
+                <div id="procedure" class="content  mt-3 ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <div class="row">
+                        <div class="col-sm-12 ai-align-left">
+                            <h1 class="title ai-admis-head-1">Admission Requirements</h1>
+                            <div class="ai-admis-margin-top pre-icon">
+                                <img src="assets1/icons/AdmissionRequirements.webp" alt="Admission Icon">
+                                <div class="ai-admis-left">
+                                    <h5 class="green-color">Mobile App Development (ADP CS) Pre-requisites</h5>
+                                    <p class="ai-content-para">50% marks in A-levels or
+                                        Intermediate from recognized institutions, in any of the following areas: </p>
+                                    <ul class="custom-list">
+                                       <li>F.Sc Pre-Medical</li>
+                      <li>F.Sc Pre-Engineering</li>
+                      <li>I.CS</li>
+
+                      <li>DAE</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="ai-admis-margin-top procedure-icon">
+                                <img src="assets1/icons/ADMISSION FORM.webp" alt="Admission Icon">
+                                <div class="ai-admis-left">
+                                    <h5 class="green-color">Procedure for Admission</h5>
+                                    <p class="ai-content-para">Individuals interested in joining BIIT
+                                        can begin by visiting our office to obtain an application form or by downloading
+                                        it from our website and completing it. Once the form is filled out, they can
+                                        either submit it in person or post it to us along with the required documents.
+                                        Alternatively, they can opt for the online application process by filling out
+                                        the form available on our website and attaching the necessary documents.
+
+                                        After submitting the application, they will need to wait for further
+                                        communication from us. This could involve receiving a call from our admission
+                                        team or being included in the merit list.
+
+                                        Upon acceptance, successful candidates will be officially enrolled in our
+                                        institution. They will then be provided with a fee payment form, which must be
+                                        completed by a specified deadline to secure their position. Failure to meet this
+                                        deadline may result in the cancellation of their enrollment and a seat will be
+                                        offered to the next candidate on the waiting list.
+                                    </p>
+                                                            <div >
+                                <a class="btn btn-base mt-0 border-radius-10 apply-now-btn" target="_blank" href="https://forms.gle/6pUwUTAKynFEhEE79" onclick="handleClick()">Apply Now</a>
+                                <!--<a class="btn btn-base mt-0 border-radius-10 apply-now-btn" href="javascript:void(0)" >Apply Now</a>-->
+
+                            </div>
+
+                                </div>
+                            </div>
+                            <div class="ai-admis-margin-top selection-icon">
+                                <img src="assets1/icons/Merit-List.webp" alt="Admission Icon">
+                                <div class="ai-admis-left">
+                                    <h5 class="green-color">Selection</h5>
+                                    <p class="ai-content-para">All admissions for undergraduate and
+                                        graduate students
+                                        shall be regulated and
+                                        recommended by the Admission Committee, after compiling a merit list based on
+                                        the grade/marks obtained in
+                                        previous qualifications.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="credit-hours" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="title ai-content-head">Degree Requirements (Credit Hours)</h1>
+                    <!-- <p class="ai-content-para">The ADP CS (Mobile App Development) students are required to take the
+                        following 44
+                        courses to earn 130 credit hours.
+                        These courses are designed to meet the general HEC requirements as proposed by the National
+                        Curriculum
+                        Revision
+                        Committee (2023).</p> -->
+                    <table class="table table-bordered main-table degree-req-table table-responsive">
+                        <thead>
+                            <tr class="table-colored-row">
+                                <th class="table-col">Areas</th>
+                                <th class="table-col">Credit Hours</th>
+                                <th class="table-col">Courses</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="table-col">Computing Core</td>
+                                <td class="table-col">34</td>
+                                <td class="table-col">10</td>
+                            </tr>
+                            <tr>
+                                <td class="table-col">Elective</td>
+                                <td class="table-col">15</td>
+                                <td class="table-col">5</td>
+                            </tr>
+                            <tr>
+                                <td class="table-col">Supporting Courses</td>
+                                <td class="table-col">3</td>
+                                <td class="table-col">1</td>
+                            </tr>
+                            <tr>
+                                <td class="table-col">General Education Requirement</td>
+                                <td class="table-col">21</td>
+                                <td class="table-col">8</td>
+                            </tr>
+                            <tr class="table-row">
+                                <td class="table-col">Totals</td>
+                                <td class="table-col">72</td>
+                                <td class="table-col">25</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                
+              <div id="fee" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="title ai-content-head">Fee Structure</h1>
+                 
+                    <table class="table table-bordered main-table degree-req-table table-responsive">
+                        <thead>
+                            <tr class="table-colored-row">
+                                <th class="table-col">Program</th>
+                                <th class="table-col">Semester</th>
+                                <th class="table-col">Academic Term</th>
+                                <th class="table-col">Admission Fee</th>
+                                <th class="table-col">Tuition Fee</th>
+                                <th class="table-col">Total Payable</th>
+                               
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="table-col">ADP CS(Mobile App Development)</td>
+                                <td class="table-col">1st</td>
+                                <td class="table-col">Fall 2026</td>
+                                <td class="table-col">15,000</td>
+                                <td class="table-col">60,000</td>
+                                <td class="table-col">75,000</td>
+                              
+                            </tr>
+                            
+                        </tbody>
+                    </table>
+<p class="desc"><strong>Note:</strong> 
+            <ul style="margin-bottom: 0;color: #0c7347 !important;">
+                
+                <li >A fee increment of 10–15% may be applied at the beginning of next academic year</li>
+                
+            </ul>
+</p>
+                </div>
+                
+                 <div id="PLOs" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="title ai-content-head">Learning Outcomes</h1><br />
+
+                    <h4 class="title learn-head">Graduates will be able
+                        to:</h4><br />
+                    <ul class="learn-points">
+                        <li>
+                            <!-- <h3 style="font-size: 20px; text-align: left;color: #0c7347;" class="title">Demonstrate a robust command of diverse
+                        programming languages</h3> -->
+                            <ul class="learn-main-points">
+                                <li>Apply knowledge of computing fundamentals, knowledge of a computing specialization,
+                                    and mathematics, science, and domain knowledge appropriate for the computing
+                                    specialization to the abstraction and conceptualization of computing models from
+                                    defined problems and requirements</li>
+
+                                <li>Identify, formulate, research literature, and solve complex computing problems
+                                    reaching substantiated conclusions using fundamental principles of mathematics,
+                                    computing sciences, and relevant domain disciplines.</li>
+
+                                <li>Design and evaluate solutions for complex computing problems, and design and
+                                    evaluate systems, components, or processes that meet specified needs with
+                                    appropriate consideration for public health and safety, cultural, societal, and
+                                    environmental considerations</li>
+
+                                <li>Create, select, adapt and apply appropriate techniques, resources, and modern
+                                    computing tools to complex computing activities, with an understanding of the
+                                    limitations</li>
+
+                                <li>Function effectively as an individual and as a member or leader in diverse teams and
+                                    in multi-disciplinary settings.</li>
+
+                                <li>Demonstrate use of team work, leadership skills, decision making and organization
+                                    theory.</li>
+
+                                <li>Communicate effectively with the computing community and with society at large about
+                                    complex computing activities by being able to comprehend and write effective
+                                    reports, design documentation, make effective presentations, and give and understand
+                                    clear instructions.</li>
+
+                                <li>Understand and assess societal, health, safety, legal, and cultural issues within
+                                    local and global contexts, and the consequential
+                                    responsibilities relevant to professional computing practice.</li>
+
+                                <li>Understand and commit to professional ethics, responsibilities, and norms of
+                                    professional computing practice.</li>
+
+                                <li>Recognize the need, and have the ability, to engage in independent learning for
+                                    continual development as a computing professional.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="2-year-timetable" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="title ai-admis-head-1">2 Year Plan</h1><br />
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Year 1
+                                </th>
+                            </tr>
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Semester 1
+                                </th>
+                            </tr>
+                            <tr class="plan-main-table">
+                                <td>#</td>
+                                <td>Course</td>
+                                <td>Course Codes</td>
+                                <td>Theory</td>
+                                <td>Skills/Lab</td>
+                                <td>Credits</td>
+                            </tr>
+
+                            <tbody class="text-center plan-main-table-1">
+                                <tr>
+                                    <td>1</td>
+                                    <td>Programming Fundamentals</td>
+                                    <td>CSC-101</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                    <td>4</td>
+
+                                </tr>
+
+                                <tr>
+                                    <td>2</td>
+                                    <td>Application of Information & Communication Technologies</td>
+                                    <td>CSC-100</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>3</td>
+                                    <td>QR 1 (Discrete Structures)</td>
+                                    <td>CSC-100</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>4</td>
+                                    <td>QR 2 (Calculus and Analytic Geometry)</td>
+                                    <td>MTH-101</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>5</td>
+                                    <td>Functional English</td>
+                                    <td>ENG-102</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>6</td>
+                                    <td>Pakistan Studies</td>
+                                    <td>SSH-201</td>
+                                    <td>2</td>
+                                    <td>-</td>
+                                    <td>2</td>
+                                </tr>
+
+                                <tr>
+                                    <td lass="text-center plan-color-marg" colspan="6" style="font-size: large;">Total
+                                        Credits = (18)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Semester 2
+                                </th>
+                            </tr>
+                            <tr class="plan-main-table">
+                                <td>#</td>
+                                <td>Course</td>
+                                <td>Course Codes</td>
+                                <td>Theory</td>
+                                <td>Skills/Lab</td>
+                                <td>Credits</td>
+                            </tr>
+
+                            <tbody class="text-center plan-main-table-1">
+                                <tr>
+                                    <td>7</td>
+                                    <td>Object Oriented Programming</td>
+                                    <td>CSC-102</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                    <td>4</td>
+                                </tr>
+
+                                <tr>
+                                    <td>8</td>
+                                    <td>Database Systems</td>
+                                    <td>CSC-103</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                    <td>4</td>
+                                </tr>
+
+                                <tr>
+                                    <td>9</td>
+                                    <td>Digital Logic Design</td>
+                                    <td>CSC-111</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>10</td>
+                                    <td>Artificial Intelligence</td>
+                                    <td>CSC-203</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>11</td>
+                                    <td>Computer Networks</td>
+                                    <td>CSC-204</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>12</td>
+                                    <td>Expository Writing</td>
+                                    <td>ENG-201</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="text-center plan-color-marg" colspan="6" style="font-size: large;">Total
+                                        Crredits = (20)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Year 2
+                                </th>
+                            </tr>
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Semester 3
+                                </th>
+                            </tr>
+                            <tr class="plan-main-table">
+                                <td>#</td>
+                                <td>Course</td>
+                                <td>Course Codes</td>
+                                <td>Theory</td>
+                                <td>Skills/Lab</td>
+                                <td>Credits</td>
+                            </tr>
+
+                            <tbody class="text-center plan-main-table-1">
+                                <tr>
+                                    <td>13</td>
+                                    <td>Data Structures</td>
+                                    <td>CSC-201</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                    <td>4</td>
+                                </tr>
+
+                                <tr>
+                                    <td>14</td>
+                                    <td>Theory of Automata</td>
+                                    <td>CSC-302</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>15</td>
+                                    <td>Operating Systems</td>
+                                    <td>CSC-301</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>16</td>
+                                    <td>Computer Organization & Assembly Language</td>
+                                    <td>CSC-211</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>17</td>
+                                    <td>Elective 1 (Web Technologies)</td>
+                                    <td>CSC-251</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>18</td>
+                                    <td>Elective 2 (Mobile Application Development 1 Lab)</td>
+                                    <td>CAI-</td>
+                                    <td>1</td>
+                                    <td>6</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="text-center plan-color-marg" colspan="6" style="font-size: large;">Total
+                                        Credits = (19)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-bordered">
+                            <tr style="border: #0c7347 solid 2px;">
+                                <th class="text-center plan-color-marg" colspan="6" style="font-size: large;">
+                                    Semester 4
+                                </th>
+                            </tr>
+                            <tr class="plan-main-table">
+                                <td>#</td>
+                                <td>Course</td>
+                                <td>Course Codes</td>
+                                <td>Theory</td>
+                                <td>Skills/Lab</td>
+                                <td>Credits</td>
+                            </tr>
+
+                            <tbody class="text-center plan-main-table-1">
+                                <tr>
+                                    <td>19</td>
+                                    <td>Software Engineering</td>
+                                    <td>CSC-205</td>
+                                    <td>3</td>
+                                    <td>-</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>20</td>
+                                    <td>Elective 3 (Advanced Programming)</td>
+                                    <td>CSC-252</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>21</td>
+                                    <td>Elective 4 (Advance Database Management Systems)</td>
+                                    <td>CSC-303</td>
+                                    <td>2</td>
+                                    <td>3</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>22</td>
+                                    <td>Elective 5 (Mobile Application Development 2 Lab)</td>
+                                    <td>CSC-</td>
+                                    <td>1</td>
+                                    <td>6</td>
+                                    <td>3</td>
+                                </tr>
+
+                                <tr>
+                                    <td>23</td>
+                                    <td>Islamic Studies</td>
+                                    <td>IS-201</td>
+                                    <td>2</td>
+                                    <td>-</td>
+                                    <td>2</td>
+                                </tr>
+
+                                <tr>
+                                    <td>24</td>
+                                    <td>Entrepreneurship</td>
+                                    <td>SSH-401</td>
+                                    <td>2</td>
+                                    <td>0</td>
+                                    <td>2</td>
+                                </tr>
+
+                                <tr>
+                                    <td>25</td>
+                                    <td>FYP/Internship</td>
+                                    <td>CSC-497</td>
+                                    <td>-</td>
+                                    <td>6</td>
+                                    <td>2</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="text-center plan-color-marg" colspan="6" style="font-size: large;">Total
+                                        Credits = (18)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="advisors-career" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="title ai-content-head">Academic Advising for ADP CS (Mobile App Development) Degree
+                        Program at
+                        BIIT</h1><br />
+                    <div class="acad-bottom">
+                        <li><strong class="green-color">Barani Institute of Information
+                                Technology (BIIT)</strong> places a strong emphasis on
+                            providing effective academic advising to guide students enrolled in the Associate Degree
+                            Programme
+                            in
+                            Computer Science program with a specialisation in <strong class="green-color">Mobile App
+                                Development (ADP CS)</strong>. Our
+                            dedicated team of academic advisors is committed to helping students make informed decisions
+                            about
+                            their academic path and future career prospects in the exciting field of Computer Science.
+                        </li>
+                    </div>
+
+                    <div class="acad-bottom-1">
+                        <h3 class="mt-2 text-center green-color">Roles of Academic Advisors:</h3>
+                        <ul>
+                            <li><strong class="role-points">Academic Planning:</strong>
+                                Advisors assist students in developing well-structured
+                                course schedules that not only meet degree requirements but also focus on
+                                Computer-related
+                                coursework.</li>
+                            <li><strong class="role-points-1">Goal Setting:</strong> Advisors work
+                                closely with students to define academic and career
+                                goals, aligning their course selections with their aspirations in the ever-evolving
+                                field of
+                                Computer Science.</li>
+                            <li><strong class="role-points-1">Clarification:</strong> Course advisors
+                                are available to provide answers to students'
+                                questions, offering clarity on degree program requirements, the AI-focused curriculum,
+                                and other
+                                academic matters.</li>
+                            <li><strong class="role-points-1">Progress Monitoring:</strong> Advisors
+                                keep a watchful eye on students' progress and
+                                intervene promptly if any challenges or issues related to studies emerge, ensuring that
+                                students
+                                are adequately prepared for careers.</li>
+                            <li><strong class="role-points-1">Resource Recommendations:</strong> They
+                                recommend additional resources, including
+                                workshops, seminars, and study groups, to enrich students' understanding and expertise
+                                in the
+                                field of Computer Science.</li>
+                            <li><strong class="role-points-1">Career Guidance:</strong> Advisors
+                                offer valuable insights into potential career paths,
+                                as well as internship opportunities and post-graduation prospects in related domains.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="job-career">
+                        <h3 class="mt-2 text-center green-color">Job Fair and Career Opportunities:
+                        </h3>
+                        <div class="acad-bottom">
+                            <li>As students near the culmination of the ADP CS degree program,
+                                BIIT hosts an <strong class="italic-font">Annual Job Fair</strong>, providing a
+                                significant opportunity
+                                for students to connect with employers and explore job prospects in their related field.
+                            </li>
+                        </div>
+
+                        <div class="key-marg">
+                            <h3 class="mt-2 text-center green-color">Key Aspects of the ADP CS Job
+                                Fair:
+                            </h3>
+                            <ul class="green-color">
+                                <li class="key-points"><strong class="role-points-1">Industry
+                                        Partners:</strong> ADP CS collaborates with leading technology companies.
+                                    These companies offer various positions tailored to computer scientists, such as
+                                    software
+                                    developers, system analysts, database administrators, and IT consultants.</li>
+                                <li class="key-points"><strong class="role-points-1">Interview
+                                        Preparation:</strong> ADP CS provides specialised interview preparation
+                                    sessions designed to equip students with computer science-specific skills required
+                                    to excel
+                                    in job interviews. This includes a focus on programming, algorithm design, and
+                                    ethical
+                                    considerations within the computer science field.</li>
+                                <li class="key-points"><strong class="role-points-1">Networking:</strong> ADP CS Job
+                                    Fair
+                                    serves as an ideal platform for students to
+                                    network with computer science professionals, gain insights into the evolving job
+                                    market, and
+                                    establish valuable connections with experts in the field.</li>
+                                <li class="key-points"><strong class="role-points-1">Job
+                                        Placement:</strong> Many ADP CS students secure job offers during the Job Fair,
+                                    and our dedicated career services team continues to assist students with job
+                                    placement even
+                                    after graduation in Computer Science.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="facilities" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+
+                    <h1 class="title ai-admis-head-1">Facilities</h2>
+                        <p class="mt-2 facilities-para">The Barani Institute of Information
+                            Technology is a
+                            cutting-edge instituition that boasts state-of-the-art computing resources and
+                            infrastructure, making it
+                            a hub for technological education and research. The building is equipped with modern lecture
+                            theatres and multiple computer labs, creating a conducive environment for learning,
+                            innovation, and
+                            collaboration.</p>
+
+                        <h3 class="mt-2 text-center green-color">Building Facilities:</h2>
+                            <p class="mt-2 building-para">The institute's
+                                building is designed to
+                                facilitate a dynamic and interactive learning experience. It features spacious lecture
+                                theatres
+                                and classrooms, where students can engage in lectures, discussions, and presentations.
+                                These
+                                spaces are equipped with the latest audio-visual equipment and comfortable seating to
+                                enhance
+                                the learning process.</p>
+
+                            <h3 class="mt-2 text-center green-color">Computer Labs:</h2>
+                                <p class="mt-2 computer-para">The institute
+                                    offers a total of eight
+                                    labs, consisting of seven teaching labs and one research lab. These labs are
+                                    equipped with
+                                    Intel multi-core machines, ensuring students have access to powerful and up-to-date
+                                    computing resources. Whether it's programming, software development, or data
+                                    analysis, these
+                                    labs provide the necessary tools for students to excel in their coursework.</p>
+
+                                <h3 class="mt-2 text-center green-color">Network Connectivity:</h2>
+                                    <p class="mt-2 network-para">All labs and
+                                        facilities in the
+                                        institute are interconnected through fast Ethernet hubs and switches. This
+                                        network
+                                        infrastructure allows for seamless communication and data sharing, creating an
+                                        environment where students can collaborate on projects, access online resources,
+                                        and
+                                        conduct research efficiently.</p>
+
+                </div>
+
+                <div id="fyp-research" class="content ai-admis-req">
+                    <div class="ai-content-top"></div>
+                    <h1 class="text-center green-color fyp-font">FYP & Research</h1>
+                    <p class="fyp-para">
+                        At Barani Institute of Information Technology, the research program is designed to offer
+                        students a
+                        diverse range of
+                        opportunities to engage in meaningful projects that contribute to the advancement of knowledge
+                        and
+                        address real-world
+                        challenges.
+                        The university's FYP includes two primary types of projects:
+                    </p>
+
+                    <ol>
+                        <li class="fyp-points">
+                            <span class="expense-point-style">•</span>
+                            Research-Based Projects
+                        </li>
+                        <li class="fyp-points">
+                            <span class="expense-point-style">•</span>
+                            App-Based Projects
+                        </li>
+                    </ol>
+
+
+
+                    <h3 class="green-color">Generative AI Projects</h3>
+                    <p class="ai-content-para">Generative Artificial Intelligence (AI) projects are at
+                        the forefront of innovation, exploring the
+                        capabilities of machines to generate content autonomously. In this category, students delve into
+                        advanced machine learning techniques to develop models capable of creating new content, such as
+                        images,
+                        text, or even multimedia. These projects often involve the exploration of Neural Networks and
+                        Machine
+                        Learning models.</p>
+                    <p class="example-project ai-content-para">Example Project: Creating Art
+                        through AI: Exploring Generative Adversarial
+                        Networks for Image Generation.</p>
+
+                    <h3 class="title green-color">Information-Based Projects</h3>
+                    <p class="ai-content-para">Information-based research projects focus on the
+                        organization, retrieval, and analysis of data to derive
+                        meaningful insights. Students in this category work on projects that involve handling large
+                        datasets,
+                        designing efficient information retrieval systems, and developing algorithms for data analysis.
+                        These
+                        projects are interdisciplinary and may span areas such as natural language processing,
+                        information
+                        retrieval, and knowledge representation.</p>
+                    <p class="example-project ai-content-para">Example Project: Semantic Search
+                        Engine: Enhancing Information Retrieval Using
+                        Natural Language Processing.</p>
+
+                    <h3 class="title green-color">Data Science Projects</h3>
+                    <p class="ai-content-para">Data Science projects emphasize the extraction of
+                        valuable knowledge from data through a combination of
+                        statistical analysis, machine learning, and domain expertise. Students working on data science
+                        projects
+                        may explore diverse applications, including predictive modeling, clustering, classification, and
+                        anomaly
+                        detection. These projects often involve collaboration with industry partners to address
+                        real-world
+                        challenges.</p>
+                    <p class="example-project ai-content-para">Example Project: Predictive
+                        Analytics for Healthcare: Developing a Model for
+                        Early Disease Detection.</p>
+
+                    <h3 class="title green-color">App-Based Projects</h3>
+                    <p class="ai-content-para">BIIT's Final Year Projects! In this unique journey,
+                        students explore hands-on experiences in web app
+                        development, mobile app creation using Flutter, and the fascinating realm of IoT hardware-based
+                        systems.
+                    </p>
+
+                    <h3 class="title green-color">Development-Based Projects</h3>
+                    <ul class="development-list">
+                        <li>
+                            <span class="development-list-style">•</span>
+                            Web App Development
+                        </li>
+                        <li>
+                            <span class="development-list-style">•</span>
+                            Mobile App Development with Flutter
+                        </li>
+                        <li>
+                            <span class="development-list-style">•</span>
+                            IoT Hardware-Based Systems
+                        </li>
+                    </ul>
+
+                    <ul class="web-list">
+                        <h3 class="title green-color">Web App Development</h3>
+                        <p class="ai-content-para">In this track, students get involved in creating
+                            dynamic and interactive web applications. They learn the
+                            basics of HTML, CSS, and JavaScript and then advance to using frameworks like React or
+                            Angular. The aim
+                            is to empower students to build websites that respond to user needs and provide a seamless
+                            online
+                            experience.</p>
+
+                        <h3 class="title green-color">Mobile App Development with Flutter</h3>
+                        <p class="ai-content-para">Flutter is the superhero in mobile app development,
+                            allowing students to design apps for both Android and
+                            iOS platforms with one set of code. At BIIT, we guide students through Dart programming
+                            language and
+                            Flutter, enabling them to bring their creative app ideas to life.</p>
+
+                        <h3 class="title green-color">IoT Hardware-Based Systems</h3>
+                        <p class="ai-content-para">Ever wondered how devices communicate with each
+                            other over the internet? That's the magic of IoT! In this
+                            track, students explore the world of sensors, microcontrollers, and communication protocols.
+                            They work
+                            on projects that connect physical devices to the internet, creating smart systems for
+                            everyday life.</p><br />
+
+                        <h3 class="title green-color">BIIT's Special Approach: Bringing Theory to Life</h3>
+                        <p class="ai-content-para">What sets BIIT apart is our focus on real-world
+                            applications. Our FYPs are not just assignments; they are
+                            opportunities to solve practical problems. We believe that learning should be practical and
+                            immediately
+                            applicable in the tech industry.</p><br />
+
+                        <h3 class="title text-center green-color">Examples of Final Year Projects
+                        </h3>
+                        <ul class="expense-tracker-list">
+                            <li class="expense-point">
+                                <span class="expense-point-style">•</span>
+                                <strong class="Project-font">Expense Tracker (Mobile App -
+                                    Flutter):</strong>
+                                Using Flutter, students create a mobile app for easy expense tracking. It's
+                                user-friendly, works on both Android and iOS, and helps you keep your finances in check.
+                            </li>
+                            <li class="expense-point">
+                                <span class="expense-point-style">•</span>
+                                <strong class="Project-font">E-Learning Platform (Web App):</strong>
+                                Bringing education to your fingertips! Students design a web-based e-learning platform
+                                with video lectures, quizzes, and a discussion forum. It's a digital space for
+                                collaborative learning.
+                            </li>
+                            <li class="expense-point">
+                                <span class="expense-point-style">•</span>
+                                <strong class="Project-font">Smart Agriculture Monitoring System
+                                    (IoT):</strong>
+                                Farming meets technology! Leveraging IoT hardware, students build a system that monitors
+                                soil moisture, integrates weather data, and automates irrigation. It's precision farming
+                                at its best.
+                            </li>
+                        </ul>
+                        <br />
+
+                        <p class="ai-content-para">At BIIT, we are all about turning ideas into real
+                            solutions. Our Final Year Projects serve as your entry
+                            point to the tech industry. Join us, explore app development and IoT, and let's make a
+                            difference
+                            together!</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- <script>
+        function showLoader() {
+            $('.preloader').fadeIn('slow');
+        }
+
+        // Function to hide the loader
+        function hideLoader() {
+            $('.preloader').fadeOut('slow');
+        }
+
+        $(document).ready(function () {
+            showLoader();
+            // Hide all content initially
+            $(".content").hide();
+
+            // Show initial description and accordion by default
+            $("#degree-desc, #accordionArtificialIntelligence").show();
+            hideLoader();
+
+            // Activate the list item corresponding to #degree-desc by default
+            $("ul li[data-target='degree-desc']").addClass('active').attr('aria-current', 'true').css({
+                'background-color': '#0C7347',
+                'color': 'white'
+            });
+
+            // Delay before smooth scroll to the degree-desc content on page load
+            setTimeout(function () {
+                $('html, body').animate({
+                    scrollTop: $("#degree-desc").offset().top - 100
+                }, {
+                    duration: 500,
+                    easing: 'swing'
+                });
+            }, 500); // 500 milliseconds delay
+
+            $("ul li").click(function (e) {
+                e.preventDefault(); // Prevent default behavior
+                e.stopPropagation(); // Stop event bubbling
+                var targetId = $(this).data("target");
+
+                // Remove 'active' class from all list items and reset styles
+                $("ul li").removeClass('active').attr('aria-current', 'false').css({
+                    'background-color': 'transparent',
+                    'color': 'black'
+                });
+
+                // Activate the clicked list item
+                $(this).addClass('active').attr('aria-current', 'true').css({
+                    'background-color': '#0C7347',
+                    'color': 'white'
+                });
+
+                // Hide all content and then show the selected content
+                $(".content").hide().attr('aria-current', 'false');
+                $("#" + targetId).show().attr('aria-current', 'true');
+
+                // Hide the degree description and accordion when clicking other list items
+                if (targetId !== 'degree-desc') {
+                    $("#degree-desc, #accordionArtificialIntelligence").hide();
+                }
+
+                // Delay before smooth scrolling to the top of the content section
+                setTimeout(function () {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top - 100
+                    }, {
+                        duration: 100,
+                        easing: 'swing'
+                    });
+                }, 500); // 500 milliseconds delay
+
+                return false;
+            });
+            // Add click handler for content to stop propagation
+            $(".content").click(function (e) {
+                e.stopPropagation();
+            });
+        });
+    </script> -->
+    <script>
+  (function(){
+    const acc = document.getElementById('nuAccordion');
+    const singleOpen = acc?.getAttribute('data-single-open') === 'true';
+
+    function setMaxHeight(panel, expanded){
+      if(expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    }
+
+    function toggleItem(item){
+      const isOpen = item.getAttribute('aria-expanded') === 'true';
+      const btn = item.querySelector('.nu-acc-button');
+      const panel = item.querySelector('.nu-acc-panel');
+
+      if(singleOpen){
+        acc.querySelectorAll('.nu-acc-item[aria-expanded="true"]').forEach(other=>{
+          if(other !== item){
+            other.setAttribute('aria-expanded','false');
+            const b = other.querySelector('.nu-acc-button');
+            const p = other.querySelector('.nu-acc-panel');
+            b.setAttribute('aria-expanded','false');
+            setMaxHeight(p,false);
+          }
+        });
+      }
+
+      item.setAttribute('aria-expanded', String(!isOpen));
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      setMaxHeight(panel, !isOpen);
+    }
+
+    // Init
+    acc.querySelectorAll('.nu-acc-item').forEach(item=>{
+      const panel = item.querySelector('.nu-acc-panel');
+      setMaxHeight(panel, false);
+      // Enable keyboard: Enter/Space
+      const btn = item.querySelector('.nu-acc-button');
+      btn.addEventListener('click', ()=>toggleItem(item));
+      btn.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          toggleItem(item);
+        }
+      });
+    });
+
+    // Optional: open from hash (#nu-panel-3)
+    const hash = location.hash && document.querySelector(location.hash);
+    if(hash && hash.classList.contains('nu-acc-panel')){
+      const item = hash.closest('.nu-acc-item');
+      toggleItem(item);
+      setTimeout(()=>hash.scrollIntoView({behavior:'smooth', block:'start'}), 100);
+    }
+
+    // Recalculate height if content size changes (e.g., fonts/images)
+    window.addEventListener('resize', ()=>{
+      acc.querySelectorAll('.nu-acc-item[aria-expanded="true"] .nu-acc-panel').forEach(p=>{
+        setMaxHeight(p,true);
+      });
+    });
+  })();
+</script>
+
+    <script>
+        function showLoader() {
+            $('.preloader').fadeIn('slow');
+        }
+
+        function hideLoader() {
+            $('.preloader').fadeOut('slow');
+        }
+
+        $(document).ready(function () {
+            showLoader();
+
+            // Hide all content initially except the default one
+            $(".content").not("#degree-desc").hide();
+            $("#accordionArtificialIntelligence").show();
+            hideLoader();
+
+            // Activate the default list item
+            $("ul li[data-target='degree-desc']").addClass('active').css({
+                'background-color': '#0C7347',
+                'color': 'white'
+            });
+
+            // Scroll to default content
+            setTimeout(function () {
+                $('html, body').animate({
+                    scrollTop: $("#degree-desc").offset().top - 100
+                }, 500);
+            }, 500);
+
+            // Improved click handler for list items
+            $("ul.ai-sidebar-list li").on('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+
+                var targetId = $(this).attr('data-target');
+                if (!targetId) return;
+
+                // Update active state
+                $("ul li").removeClass('active').css({
+                    'background-color': 'transparent',
+                    'color': 'black'
+                });
+                $(this).addClass('active').css({
+                    'background-color': '#0C7347',
+                    'color': 'white'
+                });
+
+                // Show/hide content
+                $(".content").hide();
+                $("#" + targetId).show();
+
+                // Special case for degree-desc
+                if (targetId === 'degree-desc') {
+                    $("#accordionArtificialIntelligence").show();
+                }
+
+                // Smooth scroll
+                setTimeout(function () {
+                    $('html, body').animate({
+                        scrollTop: $("#" + targetId).offset().top - 100
+                    }, 100);
+                }, 100);
+            });
+
+            // Prevent content from closing when clicking inside
+            $(".content").on('click', function (e) {
+                e.stopPropagation();
+            });
+
+            // Make sure accordion clicks work properly
+            $(".accordion-button").on('click', function (e) {
+                e.stopPropagation();
+            });
+        });
+    </script>
+
+
+</html>
